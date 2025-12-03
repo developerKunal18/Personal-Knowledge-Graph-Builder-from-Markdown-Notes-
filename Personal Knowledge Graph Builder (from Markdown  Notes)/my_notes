@@ -1,0 +1,54 @@
+# 🧠 Personal Knowledge Graph Builder from Markdown Notes 
+
+## 💡 Overview
+The **Personal Knowledge Graph Builder** converts your Markdown notes (`.md` files) into a fully interactive, visual knowledge graph.
+
+It scans your notes folder, extracts:
+- Titles  
+- Headings  
+- Links (`[text](note.md)` and `[[WikiLinks]]`)  
+- Text content  
+- Keywords  
+
+Then it builds a **graph of interconnected ideas**, showing how your notes relate to one another.  
+Finally, it exports an **interactive HTML graph** you can explore visually in your browser.
+
+Perfect for:
+- Zettelkasten users  
+- Students & researchers  
+- Writers & developers  
+- PKM (Personal Knowledge Management)  
+- Note-taking and idea exploration  
+
+---
+
+## 🚀 Features
+- 📂 Scans all Markdown files recursively  
+- 🔗 Detects internal Markdown links  
+- 📎 Supports wikilinks (`[[Note Name]]`)  
+- 🧠 Infers connections using shared keywords  
+- 🕸 Builds a graph using NetworkX  
+- 🌐 Exports an interactive HTML network using PyVis  
+- 📊 Also exports CSV files for nodes and edges  
+- 💻 Fully offline and private — your notes never leave your device  
+
+---
+
+## 🧠 How It Works
+1. Parse each `.md` file  
+2. Extract:
+   - Title (from `# Heading` or filename)
+   - Internal links
+   - Wiki-style links
+   - Cleaned plain text
+3. Convert text to keywords (4+ letter words, top frequency)  
+4. Build:
+   - **Explicit edges** (actual Markdown links)
+   - **Inferred edges** (keyword overlap)  
+5. Export:
+   - `nodes.csv`
+   - `edges.csv`
+   - `graph.html` (interactive visualization)
+
+---
+
