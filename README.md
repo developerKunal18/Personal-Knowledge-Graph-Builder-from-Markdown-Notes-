@@ -1,0 +1,2 @@
+# Personal-Knowledge-Graph-Builder-from-Markdown-Notes-
+Turn your scattered notes (Markdown files) into a browsable knowledge graph. This tool:  scans a folder of .md files,  extracts headings and internal links (and optional keywords),  builds a node-edge graph (notes as nodes, links/mentions as edges),  exports an interactive HTML visualization you can open in the browser (pan/zoom, click nodes) .
